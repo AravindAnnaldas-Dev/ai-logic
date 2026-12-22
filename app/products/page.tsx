@@ -68,7 +68,7 @@ const Products = () => {
           <p>Filter product:</p>
           <input
             type="search"
-            className="w-full p-2 rounded-lg border border-black"
+            className="w-full max-w-100 p-2 rounded-lg border border-black"
             value={inputValue}
             onChange={(e) => setInputValue(e.target.value)}
           />

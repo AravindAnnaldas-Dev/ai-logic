@@ -14,19 +14,11 @@ const Login = () => {
   const handleSubmit = (e: React.SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
 
-    if (!email.trim() && !password.trim()) return;
-
-    const cookiesEmail = Cookies.get("email");
-    const cookiesPass = Cookies.get("password");
+    if (!email.trim() || !password.trim()) return;
 
     Cookies.set("email", email);
     Cookies.set("password", password);
-
-    if (!cookiesEmail && !password) return;
-
-    if (cookiesEmail === email && cookiesPass === password) {
-      router.push("/products");
-    }
+    router.push("/products");
   };
 
   return (
